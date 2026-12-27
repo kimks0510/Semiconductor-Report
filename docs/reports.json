@@ -1,5 +1,12 @@
 ﻿[
     {
+        "id":  "2026-12-28",
+        "file":  "2026-12-28-briefing.md",
+        "type":  "daily",
+        "label":  "2026-12-28",
+        "date":  "2026-12-28"
+    },
+    {
         "id":  "2026-12-24",
         "file":  "2026-12-24-briefing.md",
         "type":  "daily",
@@ -266,13 +273,6 @@
         "date":  "2026-08-10"
     },
     {
-        "id":  "2026-08-09",
-        "file":  "2026-08-09-briefing.md",
-        "type":  "daily",
-        "label":  "2026-08-09",
-        "date":  "2026-08-09"
-    },
-    {
         "id":  "competitor-timeline",
         "file":  "competitor-timeline.md",
         "type":  "competitor-timeline",
@@ -284,6 +284,13 @@
         "file":  "price-indicators.md",
         "type":  "price-indicators",
         "label":  "가격.공급 지표",
+        "date":  "2026-08-09"
+    },
+    {
+        "id":  "2026-08-09",
+        "file":  "2026-08-09-briefing.md",
+        "type":  "daily",
+        "label":  "2026-08-09",
         "date":  "2026-08-09"
     },
     {
